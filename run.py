@@ -54,7 +54,7 @@ drive.mount('/content/drive')
 
 """# Settings"""
 
-UPSTAGE_API_KEY = "up_NOntrQPGp8NAti7SGWS1agfMECzrO"
+UPSTAGE_API_KEY = {UPSTAGE_API_KEY}
 
 data_path = "/content/drive/MyDrive/자연어처리/vector_db" # 데이터 폴더 경로
 
